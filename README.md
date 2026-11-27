@@ -31,6 +31,27 @@ The dataset contains 9,000 records covering digital habits and cognitive perform
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/a7mad-69/Brainrot-Data-Analysis/blob/main/brainrot_analysis.ipynb)
 
+
+## Data Visualizations
+
+### 1. Correlation Heatmap
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+Exploring correlations between digital habits and cognitive performance indicators.
+
+### 2. Cognitive Decay by Platform
+
+![Platform Comparison](images/platform_comparison.png)
+
+Comparing cognitive decay distributions across social media platforms.
+
+### 3. Screen Time vs. Attention Span
+
+![Screen Time and Attention](images/screen_time_attention.png)
+
+Exploring the relationship between screen time and attention span.
+
 ## Machine Learning Application
 
 This analysis was extended into an interactive web application using a Random Forest classification model.
